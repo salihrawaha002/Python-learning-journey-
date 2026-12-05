@@ -30,6 +30,7 @@ Python-Learning-Portfolio/
 │   └── More Projects...
 │
 └── README.md
+
 🎯 Skills Learned
 Python Fundamentals
 Variables and Data Types
@@ -41,17 +42,20 @@ Object-Oriented Programming
 Exception Handling
 Data Structures
 Problem Solving
+
 📈 Goals
 Complete Python Mastery
 Build Real-World Projects
 Learn Data Science
 Learn Machine Learning
 Contribute to Open Source Projects
+
 🛠 Technologies Used
 Python 3
 Jupyter Notebook
 Git
 GitHub
+
 ⭐ Future Improvements
 Data Science Projects
 Machine Learning Models
